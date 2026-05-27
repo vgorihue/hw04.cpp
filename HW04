@@ -1,0 +1,13 @@
+#include <iostream>
+using namespace std;
+
+int main(){
+    cout << "Program Name: Small World" << endl;
+    cout << "Purpose: Extend programming functionality and experience" << endl;
+    cout << "Author:Valentina Orihuela" << endl;
+    cout << "Date Last Modified: 27/05/2026" << endl;
+    cout << "********************" << endl;
+    cout << "*Valentina Orihuela*" << endl;
+    cout << "********************" << endl;
+    return 0;
+}
